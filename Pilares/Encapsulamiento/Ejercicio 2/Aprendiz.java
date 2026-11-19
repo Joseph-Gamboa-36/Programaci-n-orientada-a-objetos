@@ -36,6 +36,18 @@ public class Aprendiz {
         System.out.println("Edad invalida. Debe estar entre 0 y 100.");
     }
 }
+
+    public void setnotaFinal(double notaFinal) {
+        if (notaFinal >= 0.0 && notaFinal <= 5.0) {
+            this.notaFinal = notaFinal;
+        } else {
+            System.out.println("Nota invalida. Debe estar entre 0.0 y 5.0.");
+        }
+    }
+
+    public boolean aprobo() {
+        return notaFinal >= 3.5;
+    }
   
     
 }
